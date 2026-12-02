@@ -45,8 +45,7 @@ services:
       POSTGRES_USER: ${POSTGRES_USER}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
       POSTGRES_DB: tmcdb
-    ports:
-      - "5432:5432"
+    # tmcdb connects to db:5432 over the Compose network; do not publish this port.
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
