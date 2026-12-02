@@ -55,7 +55,7 @@ services:
       retries: 10
 
   tmcdb:
-    image: ghcr.io/kaldis-berzins/tmcdb:v0.1.0
+    image: ghcr.io/kaldis-berzins/tmcdb:v0.2.0
     labels:
       - "traefik.enable=true"
       - "traefik.http.routers.tmcdb.rule=Host(`tmcdb.kaldisberzins.com`)"
